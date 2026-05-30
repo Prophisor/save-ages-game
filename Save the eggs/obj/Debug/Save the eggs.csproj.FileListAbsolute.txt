@@ -1,0 +1,20 @@
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\bin\Debug\Save the eggs.exe.config
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\bin\Debug\Save the eggs.exe
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\bin\Debug\Save the eggs.pdb
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\obj\Debug\Save the eggs.csproj.AssemblyReference.cache
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\obj\Debug\Save_the_eggs.Form1.resources
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\obj\Debug\Save_the_eggs.Properties.Resources.resources
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\obj\Debug\Save the eggs.csproj.GenerateResource.cache
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\obj\Debug\Save the eggs.csproj.CoreCompileInputs.cache
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\obj\Debug\Save the eggs.exe
+C:\Users\Siyamend\Desktop\C#-Programme\Save the eggs\obj\Debug\Save the eggs.pdb
+I:\develop\C#\C#-Programme\Save the eggs\bin\Debug\Save the eggs.exe.config
+I:\develop\C#\C#-Programme\Save the eggs\bin\Debug\Save the eggs.exe
+I:\develop\C#\C#-Programme\Save the eggs\bin\Debug\Save the eggs.pdb
+I:\develop\C#\C#-Programme\Save the eggs\obj\Debug\Save the eggs.csproj.AssemblyReference.cache
+I:\develop\C#\C#-Programme\Save the eggs\obj\Debug\Save_the_eggs.Form1.resources
+I:\develop\C#\C#-Programme\Save the eggs\obj\Debug\Save_the_eggs.Properties.Resources.resources
+I:\develop\C#\C#-Programme\Save the eggs\obj\Debug\Save the eggs.csproj.GenerateResource.cache
+I:\develop\C#\C#-Programme\Save the eggs\obj\Debug\Save the eggs.csproj.CoreCompileInputs.cache
+I:\develop\C#\C#-Programme\Save the eggs\obj\Debug\Save the eggs.exe
+I:\develop\C#\C#-Programme\Save the eggs\obj\Debug\Save the eggs.pdb
